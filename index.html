@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AVSuite: video, sound and picture tools in Go</title>
+<meta name="description" content="AVSuite brings well-known tools for video, sound and pictures to the Go language: ffmpeg-go, PictureMagic and imagelibs.">
+<meta property="og:title" content="AVSuite">
+<meta property="og:description" content="Video, sound and picture tools, written in Go.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avsuite-go.github.io/">
+<meta property="og:image" content="https://avsuite-go.github.io/assets/social-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://avsuite-go.github.io/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="copy.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <p class="name">AVSuite</p>
+  <nav aria-label="Main">
+    <a href="#libraries">Libraries</a>
+    <a href="#licences">Licences</a>
+    <a href="https://github.com/avsuite-go">GitHub</a>
+  </nav>
+  <h1>Video, sound and picture tools, written in Go.</h1>
+  <p class="lead">Each tool is one program. You need no C compiler and no separate libraries.</p>
+</header>
+
+<main>
+  <div class="stage">
+    <section class="product media" aria-labelledby="media">
+      <div class="words">
+        <h2 id="media"><img src="assets/ffmpeg-go-logo.svg" alt="ffmpeg-go" width="542" height="96"></h2>
+        <p>Converts, streams and examines video and audio. A port of FFmpeg.</p>
+        <div class="command">
+          <code>go install github.com/avsuite-go/ffmpeg/cmd/ffmpeg@latest</code>
+          <button type="button" data-copy>Copy</button>
+        </div>
+        <p class="links"><a href="https://github.com/avsuite-go/ffmpeg#readme">Read the guide</a> <a href="https://github.com/avsuite-go/ffmpeg/blob/main/FORMATS.md">See all formats</a></p>
+      </div>
+      <img class="gopher" src="assets/ffmpeg-go-gopher.svg" alt="Gopher with headphones that holds a play button" width="414" height="552">
+    </section>
+
+    <section class="product picture" aria-labelledby="picture">
+      <div class="words">
+        <h2 id="picture"><img src="assets/picturemagic-logo.svg" alt="PictureMagic" width="693" height="97"></h2>
+        <p>Reads, changes and writes pictures. A port of ImageMagick.</p>
+        <div class="command">
+          <code>go install github.com/avsuite-go/picturemagic/cmd/picmagic@latest</code>
+          <button type="button" data-copy>Copy</button>
+        </div>
+        <p class="links"><a href="https://github.com/avsuite-go/picturemagic#readme">Read the guide</a></p>
+      </div>
+      <img class="gopher" src="assets/picturemagic-gopher.svg" alt="Gopher with a top hat that holds a picture and a magic wand" width="440" height="648">
+    </section>
+  </div>
+
+  <div class="facts">
+    <section>
+      <h2>Before you start</h2>
+      <p>Install <a href="https://go.dev/dl">Go</a> 1.27 or later, and then copy a command from this page.</p>
+      <p>You can use both tools now, but they are not complete. The guide of each tool tells you what is ready.</p>
+    </section>
+
+    <section id="libraries">
+      <h2>Libraries for your Go programs</h2>
+      <p>The project <a href="https://github.com/avsuite-go/imagelibs#readme">imagelibs</a> has the image libraries that the tools use. Each one is separate.</p>
+      <ul>
+        <li><a href="https://github.com/avsuite-go/imagelibs/blob/main/jpeg/README.md">jpeg</a> JPEG pictures, from libjpeg-turbo</li>
+        <li><a href="https://github.com/avsuite-go/imagelibs/blob/main/openjpeg/README.md">openjpeg</a> JPEG 2000 pictures, from OpenJPEG</li>
+        <li><a href="https://github.com/avsuite-go/imagelibs/blob/main/jxl/README.md">jxl</a> JPEG XL pictures and animations, from libjxl</li>
+        <li><a href="https://github.com/avsuite-go/imagelibs/blob/main/webp/README.md">webp</a> WebP pictures and animations, from libwebp</li>
+        <li><a href="https://github.com/avsuite-go/imagelibs/blob/main/lcms/README.md">lcms</a> Color profiles, from Little CMS</li>
+      </ul>
+    </section>
+
+    <section id="licences">
+      <h2>Licences</h2>
+      <p>Each project has the licence of its original.</p>
+      <ul>
+        <li><a href="https://github.com/avsuite-go/ffmpeg/blob/main/LICENSING.md">ffmpeg-go</a> LGPL 2.1 or later. Some optional parts use the GPL.</li>
+        <li><a href="https://github.com/avsuite-go/picturemagic/blob/main/LICENSE">PictureMagic</a> ImageMagick License.</li>
+        <li><a href="https://github.com/avsuite-go/imagelibs/blob/main/LICENSING.md">imagelibs</a> BSD, MIT and IJG licences.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <p>These are not the official projects. The authors of FFmpeg, ImageMagick and the original libraries do not make or endorse them. FFmpeg is a trademark of Fabrice Bellard.</p>
+  <p>The gophers are based on the Go gopher by <a href="https://reneefrench.blogspot.com/">Renee French</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The <a href="https://github.com/avsuite-go/brand">brand repository</a> has the logos.</p>
+</footer>
+</body>
+</html>
